@@ -1,27 +1,23 @@
-# PURFS COIN — Miner Prototype
+# PURFS COIN — UI prototype
 
-Starter website for the PURFS COIN community mining interface.
+Next.js 14 interface prototype for PURFS COIN (PFS).
 
-## Status
-This is a **frontend-only prototype**. Mining balance is simulated in the browser and is not a blockchain token, transferable asset, or withdrawable balance. Do not use it to promise financial returns.
+## Pages included
+Dashboard, Mining, Wallet, Referral, Rewards, Withdraw, History, Profile, Settings, Help Center.
+
+## Navigation and motion
+- Desktop: rounded-corner sidebar navigation.
+- Mobile: floating bottom navigation with an All pages sheet.
+- Motion uses restrained fades, transitions, icon micro-interactions, and a slow ambient coin halo. No bounce or vertical bobbing animations.
+- Respects `prefers-reduced-motion`.
+
+## Important
+This is a front-end prototype only. Mining and balance are browser-side simulations. There is no real token, wallet connection, backend reward ledger, or withdrawal functionality. Do not present demo balances as withdrawable cryptocurrency.
 
 ## Run locally
 ```bash
 npm install
 npm run dev
 ```
-Open http://localhost:3000
 
-## Deploy
-Import this repository into Vercel. Framework preset: Next.js. Build command: `npm run build`.
-
-## Planned integrations
-- Telegram Mini App authentication (server-side `initData` verification)
-- Firebase Authentication and Cloud Firestore via server-side API
-- TON Connect and a reviewed Jetton contract on testnet first
-
-## Security notes
-- Never put Firebase Admin service-account credentials or wallet seed phrases in frontend code or GitHub.
-- Do not trust a balance, mining duration, referral, or Telegram user ID sent by the browser.
-- Implement rewards on a trusted server with rate limits, atomic Firestore transactions, and audit logs before real users.
-- Review the MIT license and third-party dependencies of any source code incorporated.
+Open http://localhost:3000.
